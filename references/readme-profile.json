@@ -1,0 +1,84 @@
+{
+  "skill_description": "XXD Panel 242｜Naive Talisman Illustration: turns the most recognisable object in a photo into one centred faux-naïf talisman — a rough, boldly simplified silhouette in flat candy-coloured shapes, loose crayon and oil-pastel scribble shading with visible hand pressure, set on a deep, soft, matte ground with a few tiny sparks or glyphs around it and an expressive non-realistic floor shadow, plus small, quiet text in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-242 or asks for naive talisman, crayon or oil-pastel folk-art illustration of an everyday object from a photo.",
+  "short_description": "稚拙护符插画：把普通对象画成一枚居中的稚拙护符，糖果色块、蜡笔涂痕、深色哑光底",
+  "zh-CN": {
+    "name": "稚拙护符插画",
+    "tagline": "把照片里的普通对象画成一枚居中的稚拙护符，深色哑光底上一块糖果色剪影。",
+    "look": "照片里最好认的那个对象被单独拿出来，居中摆在深沉、柔雾、哑光的底色上，画成一个粗略、大胆简化的剪影，用扁平的糖果色块拼成，轮廓故意有点歪。蜡笔和油粉彩的涂痕看得见手的轻重。颜色从照片里取两到四种，调成更活泼的粉、橙、蓝、绿、黄，在暗底上跳出来；周围只有几颗小火花、小点或小符号，下方一块不写实的落地影。角落里可以有一行很小的标题或注释，语种不限。",
+    "traits": ["稚拙护符", "居中剪影", "糖果色块", "蜡笔涂痕", "深色哑光底", "少量符号"],
+    "good": [
+      "一个轮廓清楚的单个物件或动物：一只杯子、一双鞋、一盆仙人掌、一只猫",
+      "带情感或纪念意义的小东西：旧玩具、钥匙串、生日蛋糕、外婆的茶壶",
+      "想做成独立插画、书封或展览小品的日常物"
+    ],
+    "poor": [
+      "人很多或想保留整个场景的照片，最后只会留下一个对象",
+      "需要准确还原样子的产品图、人像或证件照，造型会被故意画歪画简",
+      "想要光滑矢量、精确立体感、商业卡通角色或满版背景的需求"
+    ]
+  },
+  "en": {
+    "name": "Naive Talisman Illustration",
+    "tagline": "Turns an everyday object in your photo into a centred naïve talisman on a deep matte ground.",
+    "look": "The most recognisable object in the photo is lifted out and placed in the centre of a deep, hazy, matte background, drawn as a rough, boldly simplified silhouette built from flat candy-coloured shapes, its outline deliberately a little off. Crayon and oil-pastel scribbles show the pressure of the hand. Two to four colours are taken from the photo and brightened into playful pinks, oranges, blues, greens and yellows that pop against the dark; only a few tiny sparks, dots or glyphs surround it, with an expressive, non-realistic shadow beneath. A small title or note in any language can sit in a corner.",
+    "traits": ["Naïve talisman", "Centred silhouette", "Candy colour shapes", "Crayon scribble", "Dark matte ground", "Few small glyphs"],
+    "good": [
+      "A single object or animal with a clear outline: a mug, a pair of shoes, a potted cactus, a cat",
+      "Small things with feeling or memory attached: an old toy, a bunch of keys, a birthday cake, grandma's teapot",
+      "Everyday objects you want as a standalone illustration, book cover or small exhibition piece"
+    ],
+    "poor": [
+      "Crowded photos or ones where you want the whole scene kept; only one object survives",
+      "Product shots, portraits or ID photos that must look exact; the shape is drawn crooked and simplified on purpose",
+      "Requests for smooth vector, accurate volume, commercial cartoon characters or a full background"
+    ]
+  },
+  "ja": {
+    "name": "素朴なお守りイラスト",
+    "tagline": "写真の中のありふれたものを、深いマットな地に置いたキャンディ色の素朴なお守りにします。",
+    "look": "写真でいちばん目立つものを一つだけ取り出し、深くかすんだマットな地の中央に据えます。形は大胆に簡略化したラフなシルエットで、平らなキャンディ色の面を組み合わせ、輪郭はわざと少しゆがませます。クレヨンとオイルパステルの塗り跡には手の力加減が残ります。色は写真から二〜四色を取り、ピンク、オレンジ、青、緑、黄色の軽やかな色にして暗い地に浮かせます。周りには小さな火花や点、記号が少しだけ。下には写実的ではない表情のある影を置きます。隅に言語を問わない小さなタイトルや注記を添えることもできます。",
+    "traits": ["素朴なお守り", "中央のシルエット", "キャンディ色の面", "クレヨンの塗り跡", "暗いマットな地", "控えめな記号"],
+    "good": [
+      "輪郭のはっきりした一つのものや動物：マグカップ、靴、サボテンの鉢、猫",
+      "思い出や気持ちのこもった小物：古いおもちゃ、鍵束、誕生日ケーキ、祖母の急須",
+      "単独のイラスト、本の表紙、小さな展示作品にしたい身の回りのもの"
+    ],
+    "poor": [
+      "人が多い写真や場面全体を残したい写真（残るのはもの一つだけです）",
+      "正確な見た目が必要な商品写真、人物写真、証明写真（形はわざとゆがめて簡略化されます）",
+      "なめらかなベクター、正確な立体感、商業キャラクター、全面の背景を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "천진한 부적 일러스트",
+    "tagline": "사진 속 평범한 물건을 짙은 무광 바탕 위 사탕색 실루엣의 천진한 부적으로 그립니다.",
+    "look": "사진에서 가장 알아보기 쉬운 물건 하나를 꺼내 짙고 흐릿한 무광 바탕 한가운데에 놓습니다. 형태는 대담하게 단순화한 거친 실루엣으로, 납작한 사탕색 면을 이어 붙이고 윤곽은 일부러 조금 비뚤게 둡니다. 크레용과 오일 파스텔 자국에는 손의 힘 조절이 그대로 남습니다. 색은 사진에서 두세 가지, 많으면 네 가지를 골라 분홍, 주황, 파랑, 초록, 노랑처럼 경쾌하게 바꿔 어두운 바탕 위에 띄웁니다. 주변에는 작은 불꽃이나 점, 기호가 몇 개뿐이고, 아래에는 사실적이지 않은 표현적인 그림자가 깔립니다. 구석에 언어 제한 없는 작은 제목이나 메모를 둘 수 있습니다.",
+    "traits": ["천진한 부적", "중앙 실루엣", "사탕색 면", "크레용 자국", "짙은 무광 바탕", "절제된 기호"],
+    "good": [
+      "윤곽이 분명한 물건이나 동물 하나: 머그컵, 신발 한 켤레, 선인장 화분, 고양이",
+      "감정이나 추억이 담긴 작은 물건: 오래된 장난감, 열쇠 꾸러미, 생일 케이크, 할머니의 찻주전자",
+      "단독 일러스트, 책 표지, 작은 전시 작품으로 만들고 싶은 일상 물건"
+    ],
+    "poor": [
+      "사람이 많거나 장면 전체를 살리고 싶은 사진(물건 하나만 남습니다)",
+      "모습이 정확해야 하는 제품 사진, 인물 사진, 증명사진(형태를 일부러 비뚤고 단순하게 그립니다)",
+      "매끈한 벡터, 정확한 입체감, 상업 캐릭터, 꽉 찬 배경을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "رسم التميمة الساذجة",
+    "tagline": "يحوّل شيئاً عادياً في صورتك إلى تميمة ساذجة في وسط اللوحة: ظلّ ملوّن بألوان الحلوى على أرضية داكنة مطفأة.",
+    "look": "يُنتزع أوضح شيء في الصورة ويوضع في وسط خلفية عميقة ضبابية مطفأة، ويُرسم كظلّ خشن مبسّط بجرأة، مبني من مساحات مسطّحة بألوان الحلوى، وحدوده مائلة قليلاً عن قصد. خطوط الطباشير الشمعي والباستيل الزيتي تُظهر ضغط اليد. تُؤخذ من الصورة لونان إلى أربعة ألوان وتُحوَّل إلى وردي وبرتقالي وأزرق وأخضر وأصفر مرحة تبرز على الخلفية الداكنة، ولا يحيط بالشيء إلا بضع شرارات أو نقاط أو رموز صغيرة، وتحته ظلّ تعبيري غير واقعي. يمكن وضع عنوان أو ملاحظة صغيرة بأي لغة في إحدى الزوايا.",
+    "traits": ["تميمة ساذجة", "ظلّ في الوسط", "مساحات بألوان الحلوى", "خربشة بالطباشير الشمعي", "أرضية داكنة مطفأة", "رموز قليلة"],
+    "good": [
+      "شيء واحد أو حيوان بحدود واضحة: كوب، زوج أحذية، أصيص صبّار، قطة",
+      "أشياء صغيرة تحمل ذكرى أو شعوراً: لعبة قديمة، حلقة مفاتيح، كعكة عيد ميلاد، إبريق شاي الجدة",
+      "أغراض يومية تريدها رسماً مستقلاً أو غلاف كتاب أو قطعة معرض صغيرة"
+    ],
+    "poor": [
+      "صور مزدحمة أو تريد الاحتفاظ بالمشهد كله؛ لا يبقى منها إلا شيء واحد",
+      "صور المنتجات أو الوجوه أو الهوية التي يجب أن تبقى دقيقة؛ فالشكل يُرسم مائلاً ومبسّطاً عن قصد",
+      "طلب رسم متجهي أملس أو حجم دقيق أو شخصيات كرتونية تجارية أو خلفية ممتلئة"
+    ]
+  }
+}

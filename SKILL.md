@@ -1,6 +1,6 @@
 ---
 name: xxd-panel-242
-description: "Create XXD Panel 242 raster artwork: a faithful photograph paired with a centred contemporary faux-naïf talisman of flat candy-coloured shapes, loose crayon and oil-pastel scribble, a dark matte ground and a few tiny orbiting glyphs. Accepts one image or a directory batch and supports top-bottom, left-right, design-only and four-device wallpaper outputs; multiple ratios or exact sizes; prompt-generated, user-exact or text-free typography. Use whenever the user invokes xxd-panel-242 or asks for this 稚拙护符插画 style."
+description: "XXD Panel 242｜Naive Talisman Illustration: turns the most recognisable object in a photo into one centred faux-naïf talisman — a rough, boldly simplified silhouette in flat candy-coloured shapes, loose crayon and oil-pastel scribble shading with visible hand pressure, set on a deep, soft, matte ground with a few tiny sparks or glyphs around it and an expressive non-realistic floor shadow, plus small, quiet text in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-242 or asks for naive talisman, crayon or oil-pastel folk-art illustration of an everyday object from a photo."
 ---
 
 # XXD Panel 242
