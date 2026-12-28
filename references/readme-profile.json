@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 242｜Naive Talisman Illustration: turns the most recognisable object in a photo into one centred faux-naïf talisman — a rough, boldly simplified silhouette in flat candy-coloured shapes, loose crayon and oil-pastel scribble shading with visible hand pressure, set on a deep, soft, matte ground with a few tiny sparks or glyphs around it and an expressive non-realistic floor shadow, plus small, quiet text in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-242 or asks for naive talisman, crayon or oil-pastel folk-art illustration of an everyday object from a photo.",
-  "short_description": "稚拙护符插画：把普通对象画成一枚居中的稚拙护符，糖果色块、蜡笔涂痕、深色哑光底",
+  "short_description": "墨绿底亮色块·油画棒叠涂·门口小黑板：把普通对象画成一枚居中的稚拙护符，糖果色块、蜡笔涂痕、深色哑光底",
   "zh-CN": {
-    "name": "稚拙护符插画",
+    "name": "墨绿底亮色块·油画棒叠涂·门口小黑板",
+    "old_name": "稚拙护符插画",
+    "open": "拿一块泛着细纹的墨绿黑板给整幅画垫底，再用亮彩油画棒涂出毛边，四周还飘着歪斜的英文和小星点。",
+    "points": [
+      {
+        "title": "大胡子顶着一顶轻皇冠",
+        "text": "黑白大胡子那张，胡须用棕灰蜡笔压得厚实，两颊点着粉橘腮红，头顶却只用黄线勾出一顶空心皇冠。顶上的黄线落得极轻，底下的厚胡子也跟着松快了。",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "边角的星点都有出处",
+        "text": "金毛叼花那张，狗嘴里叼着一枝浅黄郁金香。花瓣的浅黄被借出来，散到黑板四周画成了星号和斜短线。浅黄在外圈这么一呼应，零散的记号和狗连成了一片。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "写画材的时候，点明下笔要有轻有重。色块边上会长出毛边，深色的底也从笔缝里透出来，亮色咬得住底子，不像光溜溜的贴纸。画盘水果也合适，橘子皮的坑洼都有了。",
+    "trick_prompt": "深哑光底色上，用蜡笔与油粉彩叠涂简化单体，保留轻重不匀的笔触与粗毛边，从原图提取 2 至 4 种亮色，四周点缀少量手绘符号与手写短句。",
+    "when": "主角好认的照片都能用：宠物、甜品、小鸟，或者黑白大头照。",
     "tagline": "把照片里的普通对象画成一枚居中的稚拙护符，深色哑光底上一块糖果色剪影。",
     "look": "照片里最好认的那个对象被单独拿出来，居中摆在深沉、柔雾、哑光的底色上，画成一个粗略、大胆简化的剪影，用扁平的糖果色块拼成，轮廓故意有点歪。蜡笔和油粉彩的涂痕看得见手的轻重。颜色从照片里取两到四种，调成更活泼的粉、橙、蓝、绿、黄，在暗底上跳出来；周围只有几颗小火花、小点或小符号，下方一块不写实的落地影。角落里可以有一行很小的标题或注释，语种不限。",
     "traits": ["稚拙护符", "居中剪影", "糖果色块", "蜡笔涂痕", "深色哑光底", "少量符号"],
