@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 242｜Naive Talisman Illustration: turns the most recognisable object in a photo into one centred faux-naïf talisman — a rough, boldly simplified silhouette in flat candy-coloured shapes, loose crayon and oil-pastel scribble shading with visible hand pressure, set on a deep, soft, matte ground with a few tiny sparks or glyphs around it and an expressive non-realistic floor shadow, plus small, quiet text in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-242 or asks for naive talisman, crayon or oil-pastel folk-art illustration of an everyday object from a photo.",
+  "skill_description": "XXD Panel 242｜Brights on Deep Green · Oil Pastel Layers · Doorway Chalkboard: turns the most recognisable object in a photo into one centred faux-naïf talisman — a rough, boldly simplified silhouette in flat candy-coloured shapes, loose crayon and oil-pastel scribble shading with visible hand pressure, set on a deep, soft, matte ground with a few tiny sparks or glyphs around it and an expressive non-realistic floor shadow, plus small, quiet text in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-242 or asks for naive talisman, crayon or oil-pastel folk-art illustration of an everyday object from a photo. Formerly Naive Talisman Illustration.",
   "short_description": "墨绿底亮色块·油画棒叠涂·门口小黑板：把普通对象画成一枚居中的稚拙护符，糖果色块、蜡笔涂痕、深色哑光底",
   "zh-CN": {
     "name": "墨绿底亮色块·油画棒叠涂·门口小黑板",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Naive Talisman Illustration",
+    "name": "Brights on Deep Green · Oil Pastel Layers · Doorway Chalkboard",
+    "old_name": "Naive Talisman Illustration",
+    "open": "A deep green chalkboard with a fine grain sets the scene. Bright oil pastels leave ragged edges, while crooked English lettering and little stars drift around the sides.",
+    "points": [
+      {
+        "title": "A big beard and a lightly drawn crown",
+        "text": "In the image drawn from a black-and-white photo of a bearded person, brown-grey crayon builds up the beard in thick strokes. Peachy-pink blush dots the cheeks, while a hollow crown is lightly outlined in yellow above. That line is barely pressed into the board, so the heavy beard below feels looser too.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "The stars come from the flower",
+        "text": "In the image of the golden retriever holding a flower, the dog holds a pale yellow tulip in its mouth. The pale yellow of the petals reappears around the chalkboard as a few asterisks and short slanting marks. That pale yellow echo ties the scattered marks back to the dog.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "When you name the materials, say to vary the pressure. The colour blocks grow ragged edges, and the dark ground shows through the gaps between strokes. The bright colour grips the surface, instead of looking like a slick sticker. It works for painted fruit too, down to the dimples in an orange peel.",
+    "trick_prompt": "On a deep matte ground, layer crayon and oil pastel to simplify a single subject. Keep the pressure uneven and the edges rough. Pull 2 to 4 bright colours from the original photo, with a few hand-drawn symbols and short handwritten phrases around the edges.",
+    "when": "Use it with any photo where the main subject is easy to recognise: a pet, a dessert, a small bird, or a black-and-white headshot.",
     "tagline": "Turns an everyday object in your photo into a centred naïve talisman on a deep matte ground.",
     "look": "The most recognisable object in the photo is lifted out and placed in the centre of a deep, hazy, matte background, drawn as a rough, boldly simplified silhouette built from flat candy-coloured shapes, its outline deliberately a little off. Crayon and oil-pastel scribbles show the pressure of the hand. Two to four colours are taken from the photo and brightened into playful pinks, oranges, blues, greens and yellows that pop against the dark; only a few tiny sparks, dots or glyphs surround it, with an expressive, non-realistic shadow beneath. A small title or note in any language can sit in a corner.",
     "traits": ["Naïve talisman", "Centred silhouette", "Candy colour shapes", "Crayon scribble", "Dark matte ground", "Few small glyphs"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "素朴なお守りイラスト",
-    "tagline": "写真の中のありふれたものを、深いマットな地に置いたキャンディ色の素朴なお守りにします。",
+    "name": "深緑地の明るい色面・オイルパステルの重ね塗り・玄関の黒板",
+    "old_name": "素朴なお守りイラスト",
+    "open": "細かな筋の入った深緑の黒板を画面の下地にして、明るい色のオイルパステルで、端にけば立ちを残しながら塗ります。周りには、斜めに書かれた英語や小さな星が浮かびます。",
+    "points": [
+      {
+        "title": "大ひげの人の頭上に浮かぶ、軽やかな王冠",
+        "text": "白黒写真から描いた大ひげの人の絵では、ひげを茶色と灰色のクレヨンで厚く塗り、両頬にピンクがかったオレンジのチークをのせています。頭の上の王冠は、黄色い線で輪郭だけを描いています。王冠の線をごく軽く引くことで、下の厚いひげまで軽やかに見えます。",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "隅の星にはちゃんと理由がある",
+        "text": "花をくわえたゴールデンレトリバーの絵では、犬が薄黄色のチューリップを1本くわえています。花びらの薄黄色を借りて、黒板の周りに星印や斜めの短い線を散らしています。外側の薄黄色が呼応して、ばらばらの記号と犬がひとつにつながります。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "画材を指定するときは、筆圧に強弱をつけることも書いておきます。色面の端がけば立ち、濃い下地も線の隙間から透けます。明るい色が下地にしっかり乗り、つるりとしたシールのようには見えません。果物を描くときにもこの塗り方が向いていて、オレンジの皮のくぼみまで表せます。",
+    "trick_prompt": "暗いマットな下地に、クレヨンとオイルパステルを重ねて、主役を簡略化して描く。筆圧に強弱をつけ、粗いけば立ちを残す。元の写真から2〜4色の明るい色を取り出し、周りに手描きの記号と短い手書きの文を少し添える。",
+    "when": "主役がひと目でわかる写真なら使えます。ペット、スイーツ、小鳥、白黒の顔写真などです。",
+    "tagline": "写真の中のありふれたものを、深い色のマットな地に、子どもらしい護符として中央に描きます。護符はキャンディカラーのシルエットにします。",
     "look": "写真でいちばん目立つものを一つだけ取り出し、深くかすんだマットな地の中央に据えます。形は大胆に簡略化したラフなシルエットで、平らなキャンディ色の面を組み合わせ、輪郭はわざと少しゆがませます。クレヨンとオイルパステルの塗り跡には手の力加減が残ります。色は写真から二〜四色を取り、ピンク、オレンジ、青、緑、黄色の軽やかな色にして暗い地に浮かせます。周りには小さな火花や点、記号が少しだけ。下には写実的ではない表情のある影を置きます。隅に言語を問わない小さなタイトルや注記を添えることもできます。",
-    "traits": ["素朴なお守り", "中央のシルエット", "キャンディ色の面", "クレヨンの塗り跡", "暗いマットな地", "控えめな記号"],
+    "traits": ["子どもらしい護符", "中央のシルエット", "キャンディカラーの色面", "クレヨンの描き跡", "深い色のマットな地", "少量の記号"],
     "good": [
       "輪郭のはっきりした一つのものや動物：マグカップ、靴、サボテンの鉢、猫",
       "思い出や気持ちのこもった小物：古いおもちゃ、鍵束、誕生日ケーキ、祖母の急須",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "천진한 부적 일러스트",
-    "tagline": "사진 속 평범한 물건을 짙은 무광 바탕 위 사탕색 실루엣의 천진한 부적으로 그립니다.",
+    "name": "짙은 초록 위 밝은 색면 · 오일 파스텔 덧칠 · 문 앞 칠판",
+    "old_name": "천진한 부적 일러스트",
+    "open": "잔결이 드러나는 짙은 초록 칠판을 그림 바탕으로 깔고, 밝은 오일 파스텔로 가장자리가 보슬보슬하게 색면을 칠해요. 주위에는 비뚤비뚤한 영어 글씨와 작은 별 모양도 흩어져 있어요.",
+    "points": [
+      {
+        "title": "큰 수염 위에 살짝 얹은 왕관",
+        "text": "흑백 사진 속 수염 난 사람을 그린 그림이에요. 수염은 회갈색 크레용으로 도톰하게 눌러 칠하고, 양 볼에는 분홍빛 도는 주황색으로 볼터치를 했어요. 머리 위에는 노란 선만으로 속이 빈 왕관을 그렸어요. 왕관의 노란 선은 아주 가볍게 그려져 있어서, 아래쪽의 묵직한 수염도 한결 느슨해 보여요.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "모서리의 별 모양에도 이유가 있어요",
+        "text": "꽃을 문 골든 리트리버 그림이에요. 입에는 연노란 튤립 한 송이를 물고 있어요. 꽃잎의 연노란색을 가져와 칠판 가장자리에 별표와 비스듬한 짧은 선을 흩어 그렸어요. 바깥쪽에서 연노랑이 이렇게 되풀이되니, 흩어진 표시와 강아지가 한 덩어리처럼 이어져요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "그림 재료를 적을 때는 손에 힘을 줬다 뺐다 하며 칠한다고 밝혀 주세요. 그러면 색면 가장자리에 보슬보슬한 결이 생기고, 어두운 바탕도 크레용 자국 사이로 비쳐요. 밝은 색이 바탕에 단단히 붙어서 매끈한 스티커처럼 보이지 않아요. 접시에 담긴 과일을 그릴 때도 잘 맞아요. 귤껍질의 오목한 굴곡까지 살아나요.",
+    "trick_prompt": "짙은 무광 바탕에 크레용과 오일 파스텔을 겹쳐 단순화한 단일 피사체를 채색하고, 힘이 고르지 않은 필치와 거친 가장자리를 살리며, 원본 사진에서 밝은 색 2~4가지를 뽑아 가장자리에 손으로 그린 기호와 짧은 손글씨 문구를 소량 추가",
+    "when": "주인공이 뚜렷한 사진이라면 무엇이든 쓸 수 있어요. 반려동물, 디저트, 새, 흑백 얼굴 사진도 좋아요.",
+    "tagline": "사진 속 평범한 사물을 짙은 무광 바탕 한가운데에 사탕색 실루엣의 어린아이 그림처럼 서툰 부적으로 그려요.",
     "look": "사진에서 가장 알아보기 쉬운 물건 하나를 꺼내 짙고 흐릿한 무광 바탕 한가운데에 놓습니다. 형태는 대담하게 단순화한 거친 실루엣으로, 납작한 사탕색 면을 이어 붙이고 윤곽은 일부러 조금 비뚤게 둡니다. 크레용과 오일 파스텔 자국에는 손의 힘 조절이 그대로 남습니다. 색은 사진에서 두세 가지, 많으면 네 가지를 골라 분홍, 주황, 파랑, 초록, 노랑처럼 경쾌하게 바꿔 어두운 바탕 위에 띄웁니다. 주변에는 작은 불꽃이나 점, 기호가 몇 개뿐이고, 아래에는 사실적이지 않은 표현적인 그림자가 깔립니다. 구석에 언어 제한 없는 작은 제목이나 메모를 둘 수 있습니다.",
-    "traits": ["천진한 부적", "중앙 실루엣", "사탕색 면", "크레용 자국", "짙은 무광 바탕", "절제된 기호"],
+    "traits": ["어린아이 그림처럼 서툰 부적", "중앙에 놓인 실루엣", "사탕색 색면", "크레용 칠 자국", "짙은 무광 바탕", "몇 개의 기호"],
     "good": [
       "윤곽이 분명한 물건이나 동물 하나: 머그컵, 신발 한 켤레, 선인장 화분, 고양이",
       "감정이나 추억이 담긴 작은 물건: 오래된 장난감, 열쇠 꾸러미, 생일 케이크, 할머니의 찻주전자",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "رسم التميمة الساذجة",
-    "tagline": "يحوّل شيئاً عادياً في صورتك إلى تميمة ساذجة في وسط اللوحة: ظلّ ملوّن بألوان الحلوى على أرضية داكنة مطفأة.",
+    "name": "ألوان زاهية على أخضر داكن · طبقات باستيل زيتي · سبورة المدخل",
+    "old_name": "رسم التميمة الساذجة",
+    "open": "تأتي خلفية الصورة على هيئة سبورة خضراء داكنة ذات نسيج دقيق، وتُلوَّن فوقها أشكال زاهية بالباستيل الزيتي، بحواف غير منتظمة. وتتناثر حولها كلمات إنجليزية مائلة ونجيمات صغيرة.",
+    "points": [
+      {
+        "title": "لحية كثيفة وتاج مرسوم بخطوط خفيفة",
+        "text": "في الرسم المأخوذ من صورة بالأبيض والأسود لشخص ذي لحية كثيفة، تُلوَّن اللحية بطبقات كثيفة من الألوان الشمعية البنية والرمادية، وتُضاف لمسات خدود وردية برتقالية. أما التاج فوق الرأس، فليس سوى خطوط صفراء ترسم شكلاً مجوفاً. خفة الخطوط الصفراء في الأعلى تجعل اللحية الكثيفة في الأسفل تبدو أقلّ ثِقلاً.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "لكل نجمة عند الحافة أصل",
+        "text": "في صورة كلب من سلالة جولدن ريتريفر يحمل زهرة، يمسك الكلب بفمه زهرة توليب صفراء فاتحة. يُستعار لون البتلات الفاتح، ثم يتكرر حول السبورة على شكل علامات نجميّة وخطوط قصيرة مائلة. هذا التكرار الأصفر عند الأطراف يصل العلامات المتناثرة بالكلب.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "عند ذكر مواد الرسم، وضّح أن ضغط اليد يتفاوت بين الخفيف والقوي. عند حواف الأشكال تظهر أطراف خشنة، ويتسرّب اللون الداكن من بين ضربات الأداة؛ وهكذا يثبت اللون الزاهي على الخلفية، بدلاً من أن يبدو كملصق أملس. وتناسب الطريقة أيضاً رسم الفاكهة في طبق، إذ تظهر نتوءات قشر البرتقال.",
+    "trick_prompt": "على خلفية داكنة مطفأة، ارسم عنصراً واحداً مبسطاً بطبقات من الألوان الشمعية والباستيل الزيتي، مع الإبقاء على ضربات متفاوتة الضغط وحواف خشنة. استخرج من الصورة الأصلية من 2 إلى 4 ألوان زاهية، وزيّن الأطراف بقليل من الرموز المرسومة يدوياً والعبارات القصيرة المكتوبة بخط اليد.",
+    "when": "يمكن استخدام صور يسهل التعرّف على موضوعها: حيوان أليف، أو حلوى، أو طائر، أو صورة قريبة بالأبيض والأسود.",
+    "tagline": "يحوّل الصورة إلى تميمة لشيء عادي فيها، مرسومة ببساطة طفولية، بصورة ظلية بلون الحلوى تتوسط خلفية داكنة مطفأة.",
     "look": "يُنتزع أوضح شيء في الصورة ويوضع في وسط خلفية عميقة ضبابية مطفأة، ويُرسم كظلّ خشن مبسّط بجرأة، مبني من مساحات مسطّحة بألوان الحلوى، وحدوده مائلة قليلاً عن قصد. خطوط الطباشير الشمعي والباستيل الزيتي تُظهر ضغط اليد. تُؤخذ من الصورة لونان إلى أربعة ألوان وتُحوَّل إلى وردي وبرتقالي وأزرق وأخضر وأصفر مرحة تبرز على الخلفية الداكنة، ولا يحيط بالشيء إلا بضع شرارات أو نقاط أو رموز صغيرة، وتحته ظلّ تعبيري غير واقعي. يمكن وضع عنوان أو ملاحظة صغيرة بأي لغة في إحدى الزوايا.",
-    "traits": ["تميمة ساذجة", "ظلّ في الوسط", "مساحات بألوان الحلوى", "خربشة بالطباشير الشمعي", "أرضية داكنة مطفأة", "رموز قليلة"],
+    "traits": ["تميمة مرسومة ببساطة طفولية", "صورة ظلية في الوسط", "مساحات بلون الحلوى", "آثار الألوان الشمعية", "خلفية داكنة مطفأة", "رموز قليلة"],
     "good": [
       "شيء واحد أو حيوان بحدود واضحة: كوب، زوج أحذية، أصيص صبّار، قطة",
       "أشياء صغيرة تحمل ذكرى أو شعوراً: لعبة قديمة، حلقة مفاتيح، كعكة عيد ميلاد، إبريق شاي الجدة",

@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 242｜Naive Talisman Illustration
+# XXD Panel 242｜Brights on Deep Green · Oil Pastel Layers · Doorway Chalkboard
 
 **Turns an everyday object in your photo into a centred naïve talisman on a deep matte ground.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A deep green chalkboard with a fine grain sets the scene. Bright oil pastels leave ragged edges, while crooked English lettering and little stars drift around the sides.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="A big beard and a lightly drawn crown"><br><strong>A big beard and a lightly drawn crown</strong><br>In the image drawn from a black-and-white photo of a bearded person, brown-grey crayon builds up the beard in thick strokes. Peachy-pink blush dots the cheeks, while a hollow crown is lightly outlined in yellow above. That line is barely pressed into the board, so the heavy beard below feels looser too.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="The stars come from the flower"><br><strong>The stars come from the flower</strong><br>In the image of the golden retriever holding a flower, the dog holds a pale yellow tulip in its mouth. The pale yellow of the petals reappears around the chalkboard as a few asterisks and short slanting marks. That pale yellow echo ties the scattered marks back to the dog.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When you name the materials, say to vary the pressure. The colour blocks grow ragged edges, and the dark ground shows through the gaps between strokes. The bright colour grips the surface, instead of looking like a slick sticker. It works for painted fruit too, down to the dimples in an orange peel.
+
+Copy this line:
+
+> On a deep matte ground, layer crayon and oil pastel to simplify a single subject. Keep the pressure uneven and the edges rough. Pull 2 to 4 bright colours from the original photo, with a few hand-drawn symbols and short handwritten phrases around the edges.
+
+**When to use it:** Use it with any photo where the main subject is easy to recognise: a pet, a dessert, a small bird, or a black-and-white headshot.
+
+**Formerly:** Naive Talisman Illustration<br>**Keywords:** Naïve talisman · Centred silhouette · Candy colour shapes · Crayon scribble · Dark matte ground · Few small glyphs
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 242 prompt.
 
-- **What it looks like:** The most recognisable object in the photo is lifted out and placed in the centre of a deep, hazy, matte background, drawn as a rough, boldly simplified silhouette built from flat candy-coloured shapes, its outline deliberately a little off. Crayon and oil-pastel scribbles show the pressure of the hand. Two to four colours are taken from the photo and brightened into playful pinks, oranges, blues, greens and yellows that pop against the dark; only a few tiny sparks, dots or glyphs surround it, with an expressive, non-realistic shadow beneath. A small title or note in any language can sit in a corner.
-- **Keywords:** Naïve talisman · Centred silhouette · Candy colour shapes · Crayon scribble · Dark matte ground · Few small glyphs
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

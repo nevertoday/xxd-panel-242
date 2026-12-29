@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 242"
   short_description: "墨绿底亮色块·油画棒叠涂·门口小黑板：把普通对象画成一枚居中的稚拙护符，糖果色块、蜡笔涂痕、深色哑光底"
-  default_prompt: "Use $xxd-panel-242 to turn my photo into Naive Talisman Illustration artwork."
+  default_prompt: "Use $xxd-panel-242 to turn my photo into Brights on Deep Green artwork."
